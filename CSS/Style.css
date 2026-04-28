@@ -1,0 +1,129 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+
+  background-color: #f2f2f2;
+
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url("../Wallpaper/Sakura night.jpg");
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(to right, #6a0dad, #ff00ff);
+  color: white;
+  padding: 20px;
+}
+
+/* SECTIONS */
+.place {
+  margin: 30px auto;
+  width: 90%;
+}
+
+/* ROW */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+  background: white;
+  width: 250px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.card img:hover {
+  transform: scale(1.08);
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+/* DESCRIPTION BOX */
+.desc-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* JAPAN */
+.japan .desc-box {
+  background: linear-gradient(to right, red, white);
+  color: black;
+}
+
+/* RUSSIA */
+.russia .desc-box {
+  background: linear-gradient(to right, #ffffff, #4da3ff, #ff3b3b);
+  color: black;
+  text-shadow: 0 0 4px rgba(0, 0, 0, 0.7);
+}
+
+/* UAE */
+.uae .desc-box {
+  background: linear-gradient(to right, red, green, white, black);
+  color: black;
+}
+
+.japan h2,
+.russia h2,
+.uae h2 {
+  display: inline-block;
+}
+
+.japan h2 {
+  background: linear-gradient(to right, red, white);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: black;
+}
+
+.russia h2 {
+  background: linear-gradient(to right, #ffffff, #4da3ff, #ff3b3b);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: black;
+}
+
+.uae h2 {
+  background: linear-gradient(to right, red, green, white, black);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: black;
+}
+
+/* FOOTER */
+.footer {
+  background: linear-gradient(to right, #6a0dad, #ff00ff);
+  color: white;
+  padding: 15px;
+  margin-top: 30px;
+}
